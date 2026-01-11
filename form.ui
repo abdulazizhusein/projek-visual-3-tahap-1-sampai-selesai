@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuMENU">
+    <property name="title">
+     <string>MENU</string>
+    </property>
+    <addaction name="actionData_Pasien"/>
+    <addaction name="actionData_Dokter"/>
+    <addaction name="actionData_Poliklinik"/>
+    <addaction name="actionData_Pendaftaran_Kunjungan_Pasien"/>
+   </widget>
+   <addaction name="menuMENU"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionData_Pasien">
+   <property name="text">
+    <string>Data Pasien</string>
+   </property>
+  </action>
+  <action name="actionData_Dokter">
+   <property name="text">
+    <string>Data Dokter</string>
+   </property>
+  </action>
+  <action name="actionData_Poliklinik">
+   <property name="text">
+    <string>Data Poliklinik</string>
+   </property>
+  </action>
+  <action name="actionData_Pendaftaran_Kunjungan_Pasien">
+   <property name="text">
+    <string>Data Pendaftaran / Kunjungan Pasien</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
